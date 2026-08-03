@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>git add .
+    <meta charset="UTF-8">
+    <title>Certificate Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Certificate Generator</h1>
+
+    <input type="text" id="name" placeholder="Enter Student Name">
+    <input type="text" id="course" placeholder="Enter Course Name">
+    <input type="date" id="date">
+
+    <button onclick="generateCertificate()">Generate Certificate</button>
+
+    <div id="certificate" class="certificate">
+        <h2>Certificate of Completion</h2>
+
+        <p>This is to certify that</p>
+
+        <h1 id="studentName">Student Name</h1>
+
+        <p>has successfully completed the course</p>
+
+        <h2 id="courseName">Course Name</h2>
+
+        <p>on</p>
+
+        <h3 id="completionDate">Date</h3>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

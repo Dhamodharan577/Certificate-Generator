@@ -1,0 +1,43 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+    text-align:center;
+}
+
+.container{
+    margin:20px auto;
+}
+
+input{
+    padding:10px;
+    margin:10px;
+    width:250px;
+}
+
+button{
+    padding:10px 20px;
+    background:green;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkgreen;
+}
+
+.certificate{
+    margin:30px auto;
+    width:700px;
+    padding:40px;
+    border:8px solid navy;
+    background:white;
+}
+
+.certificate h1{
+    color:darkblue;
+}
+
+.certificate h2{
+    color:#444;
+}
