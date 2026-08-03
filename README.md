@@ -1,3 +1,4 @@
+HEAD
 # Certificate Generator
 
 ## Technologies Used
@@ -17,3 +18,5 @@
 2. Open `index.html` in a web browser.
 3. Fill the form.
 4. Click **Generate Certificate**.
+# Certificate-Generator
+f9c166ecc7c94b9bb5347cf0e30c9b6d9bd5553a
